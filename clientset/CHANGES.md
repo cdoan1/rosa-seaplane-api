@@ -1,5 +1,20 @@
 # Changes
 
+## 0.1.26 Dec 07 2026
+
+- ROSAENG-76030: feat: add featuregate resource support Signed-off-by: marcolan018 <llan@redhat.com>
+- exposing the etcd backup KMS keys setting as a passthrough parameter
+- chore(clientset): bump version to clientset/v0.1.28
+- Update module golang.org/x/net to v0.62.0 [SECURITY]
+- ROSAENG-65207 | feat: support registry management in v2
+- feat: manage default ingress DNS and serving cert for hosted clusters
+- chore: bump to k8s 0.37 and pin released openshift/hypershift deps
+- chore(clientset): bump version to clientset/v0.1.27
+- added more testing of ECR env variables, fixed write-mode of ImageContainerSources
+- chore(clientset): bump version to clientset/v0.1.26
+- Remove incorrect kubelet association from ClusterConfiguration
+
+
 ## 0.1.28 Dec 02 2026
 
 - Update module golang.org/x/net to v0.62.0 [SECURITY]

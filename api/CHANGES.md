@@ -1,5 +1,22 @@
 # Changes
 
+## 0.1.30 Dec 11 2026
+
+- Update module golang.org/x/net to v0.64.0 [SECURITY] (#773)
+- chore(api): bump version to api/v0.1.31
+- ROSAENG-75447: feat(api): add operator role discovery endpoint
+- ROSAENG-65153 | feat: Day 2 image mirrors (IDMS) for ROSA HCP clusters
+- ROSAENG-76030: feat: add featuregate resource support Signed-off-by: marcolan018 <llan@redhat.com>
+- exposing the etcd backup KMS keys setting as a passthrough parameter
+- chore(api): bump version to api/v0.1.30
+- Update module golang.org/x/net to v0.62.0 [SECURITY]
+- feat(seaplane-operator): place each HostedCluster on an HCP slot (ROSAENG-75066)
+- ROSAENG-65207 | feat: support registry management in v2
+- ROSAENG-67498 Resolve authz grants from DynamoDB
+- feat: manage default ingress DNS and serving cert for hosted clusters
+- chore: bump to k8s 0.37 and pin released openshift/hypershift deps
+
+
 ## 0.1.31 Dec 10 2026
 
 - ROSAENG-75447: feat(api): add operator role discovery endpoint
